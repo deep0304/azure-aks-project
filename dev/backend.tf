@@ -1,12 +1,12 @@
  terraform{
     backend "azurerm" {
-      resource_group_name  = "savetfstate"
+      resource_group_name  = "tf-rg"
       storage_account_name = "tfstateaccsave553"
       container_name       = "tfstate-dev"
-      key                  = "terraform.tfstate"
+      key                  = "dev.terraform.tfstate"
   }
  }
- provuder "azurerm" {
+ provider "azurerm" {
    # Configuration options
    features {
      key_vault {

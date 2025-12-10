@@ -1,5 +1,10 @@
- variable "subscription_id" {
-  description = "The Subscription ID for the Azure resources."
+#  variable "subscription_id" {
+#   description = "The Subscription ID for the Azure resources."
+#   type        = string
+
+# }
+variable "key_vault_name" {
+  description = "The name of the Key Vault."
   type        = string
 }
 variable "rg_name" {
@@ -11,3 +16,9 @@ variable "loc_name" {
   type        = string
 
 }
+# variable "service_principal_name" {
+#     type = string
+# }
+
+# variable "service_principal_object_id" {}
+# variable "service_principal_tenant_id" {}

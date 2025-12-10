@@ -1,5 +1,5 @@
 data "azurerm_kubernetes_service_versions" "current" {
-  location = var.location
+  location =  "East Asia"
   include_preview = false  
 }
 
@@ -7,7 +7,7 @@ resource "azurerm_kubernetes_cluster" "aks_dev" {
   name                = var.cluster_name
   location            = var.loc_name
   resource_group_name = var.rg_name
-  dns_prefix          = "${random_pet.prefix.id}-k8s"
+  dns_prefix          = "aks-dev-k8s"
   kubernetes_version  = data.azurerm_kubernetes_service_versions.current.latest_version
   node_resource_group = "${var.rg_name}-nodes"
 
